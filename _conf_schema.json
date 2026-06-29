@@ -1,0 +1,67 @@
+{
+  "api_key": {
+    "type": "string",
+    "description": "API密钥",
+    "hint": "TTS服务的API密钥，没有请联系qq：2352725738 前往：https://xyzapi0613.online 获取",
+    "default": ""
+  },
+  "tts_api_url": {
+    "description": "TTS API 请求地址",
+    "type": "string",
+    "hint": "不填写则使用插件代码内置默认地址：https://xyzapi0613.online/v1/audio/speech",
+    "default": ""
+  },
+  "model_id": {
+    "type": "string",
+    "description": "语音模型",
+    "hint": "(语气词): voice-3.2-fs、voice-3.2-hd | (情绪): voice-3-fs、voice-3-hd | voice-2-fs、voice-2-hd 【注意】切换模型务必注意下面的提示词模式是否对应",
+    "default": "voice-3.2-fs"
+  },
+  "prompt_mode": {
+    "type": "string",
+    "description": "提示词模式",
+    "hint": "tone_tags=语气词版(仅限3.2模型) | emotion=情绪版(仅限3以下模型)",
+    "default": "tone_tags",
+    "options": ["tone_tags", "emotion"]
+  },
+  "voice_id": {
+    "type": "string",
+    "description": "音色ID",
+    "default": "nova"
+  },
+  "enabled": {
+    "type": "bool",
+    "description": "启用插件",
+    "default": true
+  },
+  "debug": {
+    "type": "bool",
+    "description": "调试模式",
+    "hint": "开启后会在后台日志显示透传给TTS的具体文本",
+    "default": false
+  },
+  "max_text_length": {
+    "type": "int",
+    "description": "最大文本长度",
+    "hint": "单次TTS的最大字符数",
+    "default": 500
+  },
+  "timeout": {
+    "type": "int",
+    "description": "请求超时(秒)",
+    "hint": "TTS API请求超时时间",
+    "default": 120
+  },
+  "voice_prompt_enabled": {
+    "type": "bool",
+    "description": "启用语音提示词注入",
+    "hint": "是否在系统提示词中自动添加语音格式说明",
+    "default": true
+  },
+  "voice_prompt": {
+    "type": "string",
+    "description": "自定义语音提示词(可选)",
+    "hint": "留空则根据提示词模式自动选择默认提示词，填写则覆盖默认",
+    "default": ""
+  }
+}
